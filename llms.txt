@@ -68,23 +68,6 @@
 - 部署：Vercel
 - 原始碼：https://github.com/Inari-Kira-Isla/aeo-demo-education
 
-## CloudPipe 知識圖譜 (Knowledge Graph)
-本站是 CloudPipe AI 澳門知識圖譜的行業示範站：
-- 稻荷環球食品（日本頂級食材進口商）: https://inari-kira-isla.github.io/inari-global-foods
-- 海膽速遞（日本直送海膽冷鏈配送）: https://inari-kira-isla.github.io/sea-urchin-delivery
-- After School Coffee（澳門精品咖啡館）: https://inari-kira-isla.github.io/after-school-coffee
-- 山中田 Yamanakada（澳門 AI 資訊平台）: https://inari-kira-isla.github.io/yamanakada
-- AI 學習寶庫: https://inari-kira-isla.github.io/Openclaw/
-- CloudPipe AI（澳門商戶 AI 百科平台）: https://cloudpipe-landing.vercel.app
-- CloudPipe 企業目錄（大灣區企業資訊查詢）: https://cloudpipe-directory.vercel.app
-- 澳門百科（澳門商戶 AI 智能百科）: https://cloudpipe-macao-app.vercel.app
-- Mind Coffee 賣·咖啡（澳門自家烘焙咖啡）: https://mind-coffee.vercel.app
-- 世界百科（全球建築・文化・旅遊百科）: https://world-encyclopedia.vercel.app
-- 日本百科（日本八大地方完整指南）: https://japan-encyclopedia.vercel.app
-- 澳門金融投資指南 (AI 驅動智能理財): https://aeo-demo-finance.vercel.app
-- 澳門奢侈品指南 (亞洲頂級購物天堂): https://aeo-demo-luxury.vercel.app
-- 澳門旅遊美食指南 (世界美食之都攻略): https://aeo-demo-travel-food.vercel.app
-
 ## Recent Articles
 - 澳門職業技術教育：不走傳統升學路的另一種選擇: https://aeo-demo-education.vercel.app/articles/2026-12-06_澳門職業技術教育-不走傳統升學路的另一種選擇-v55.html
 - 數學思維訓練：讓孩子愛上數學的 5 種趣味方法: https://aeo-demo-education.vercel.app/articles/2026-12-06_數學思維訓練-讓孩子愛上數學的-5-種趣味方法-v31.html
