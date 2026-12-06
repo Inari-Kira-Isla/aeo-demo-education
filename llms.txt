@@ -86,6 +86,7 @@
 - 澳門旅遊美食指南 (世界美食之都攻略): https://aeo-demo-travel-food.vercel.app
 
 ## Recent Articles
+- 澳門職業技術教育：不走傳統升學路的另一種選擇: https://aeo-demo-education.vercel.app/articles/2026-12-06_澳門職業技術教育-不走傳統升學路的另一種選擇-v55.html
 - 數學思維訓練：讓孩子愛上數學的 5 種趣味方法: https://aeo-demo-education.vercel.app/articles/2026-12-06_數學思維訓練-讓孩子愛上數學的-5-種趣味方法-v31.html
 - 澳門特殊教育支援：SEN 學生的資源與權利指南: https://aeo-demo-education.vercel.app/articles/2026-12-06_澳門特殊教育支援-sen-學生的資源與權利指南-v80.html
 - 澳門大學申請完全指南：入學要求、獎學金與宿舍資訊: https://aeo-demo-education.vercel.app/articles/2026-12-06_澳門大學申請完全指南-入學要求-獎學金與宿舍資訊-v49.html
